@@ -11,8 +11,8 @@ The entire stack runs locally with **one command**.
 
 | | URL |
 |---|---|
-| Frontend (app, Vercel) | _add your Vercel URL here_ |
-| Backend (API, Render) | _add your Render backend URL here_ |
+| Frontend (app, Vercel) | https://ahoum-sessions-marketplace.vercel.app |
+| Backend (API, Render) | https://ahoum-backend-y78n.onrender.com/api/sessions |
 
 > Just open the frontend URL and click **Sign in** — OAuth is configured on the
 > live deployment, so no setup is needed to try it.
@@ -60,8 +60,8 @@ origin, which keeps cookies/CORS simple.
 
 ### 2. Clone
 ```bash
-git clone <your-repo-url>
-cd "Fullstack Project"
+git clone https://github.com/FahadAhmed-8/ahoum-sessions-marketplace.git
+cd ahoum-sessions-marketplace
 ```
 
 ### 3. Configure environment
